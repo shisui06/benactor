@@ -1,0 +1,32 @@
+{
+  "name": "@packages/database",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "db:studio": "drizzle-kit studio --config=drizzle-studio.config.ts",
+    "db:check": "drizzle-kit check --config=drizzle-studio.config.ts",
+    "db:pull": "drizzle-kit pull --config=drizzle-studio.config.ts",
+    "db:push": "drizzle-kit push --config=drizzle-studio.config.ts",
+    "db:migrate": "drizzle-kit --config=drizzle-studio.config.ts migrate",
+    "db:refresh": "drizzle-kit --config=drizzle-studio.config.ts refresh",
+    "db:generate": "drizzle-kit --config=drizzle-studio.config.ts generate"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "dotenv-expand": "^12.0.1",
+    "drizzle-orm": "^0.38.1",
+    "pg": "^8.13.1"
+  },
+  "devDependencies": {
+    "@packages/eslint-config": "workspace:*",
+    "@packages/typescript-config": "workspace:*",
+    "@types/pg": "^8.11.10",
+    "drizzle-kit": "^0.30.0",
+    "zod": "catalog:"
+  },
+  "exports": {
+    "./db": "./src/database.ts",
+    "./schemas": "./src/schemas/ex_schema.ts"
+  }
+}

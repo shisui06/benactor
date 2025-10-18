@@ -1,0 +1,47 @@
+import * as React from "react";
+
+const SvgIcon: React.FC<React.SVGProps<SVGElement>> = (props) => (
+  <svg
+    xmlns="http://www.w3.org/2000/svg"
+    id="svg1782"
+    width="57.938"
+    height="57.938"
+    version="1.1"
+    viewBox="0 0 15.329 15.329"
+  >
+    <g id="layer1" transform="translate(-239.19 -176.47)">
+      <g
+        id="g35486"
+        fill="#000"
+        fillOpacity="1"
+        color="#000"
+        transform="translate(106.183 -42.135)scale(.57694)"
+      >
+        <g id="g35478" transform="matrix(-1 0 0 1 487.645 0)">
+          <path
+            id="path35474"
+            strokeWidth="0.358"
+            d="M230.716 379.337v23.037h6.621v-11.462l14.383 14.384h4.954zm.253-.254 25.959 25.959v-4.954l-14.383-14.383h11.462v-6.622z"
+          ></path>
+          <path
+            id="path35476"
+            d="M230.537 378.904v23.651h6.979v-11.211l14.13 14.13h5.461v-5.46l-14.128-14.13h11.207v-6.98zm.863.358h22.428v6.263h-11.715l14.635 14.637v4.445zm-.505.506 25.345 25.347-4.445.002-14.637-14.636v11.714h-6.263z"
+          ></path>
+        </g>
+        <g id="g35484">
+          <path
+            id="path35480"
+            strokeWidth="0.358"
+            d="M284.776 405.042v-23.038h-6.622v11.462l-14.383-14.383h-4.954zm-.254.254-25.958-25.959v4.954l14.382 14.383h-11.462v6.621z"
+          ></path>
+          <path
+            id="path35482"
+            d="M258.385 378.904v5.461l14.129 14.13h-11.21v6.98h23.651v-23.651h-6.98v11.21l-14.13-14.13Zm.863.358h4.45l14.636 14.636v-11.714h6.262v22.425zm-.506.506 25.348 25.35-22.426-.003v-6.262h11.715l-14.637-14.636Z"
+          ></path>
+        </g>
+      </g>
+    </g>
+  </svg>
+);
+
+export default SvgIcon;
